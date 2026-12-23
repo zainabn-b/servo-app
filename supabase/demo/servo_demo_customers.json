@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "auth_requirements": {
+    "endpoint": "Supabase Auth Admin API",
+    "signup_role_metadata": "customer",
+    "email_confirmed_by_operator_script": true,
+    "demo_marker": "app_metadata.servo_demo_seed",
+    "marker_value": "servo-final-project-v1",
+    "password_source": "SERVO_DEMO_PASSWORD environment variable; never stored in this file"
+  },
+  "customers": [
+    { "email": "servo-demo-customer-01@example.com", "name": "Ayesha Iqbal", "whatsapp": "+92 300 555 0101", "city": "Sahiwal", "area": "Farid Town" },
+    { "email": "servo-demo-customer-02@example.com", "name": "Bilal Hussain", "whatsapp": "+92 300 555 0102", "city": "Faisalabad", "area": "Madina Town" },
+    { "email": "servo-demo-customer-03@example.com", "name": "Hira Nawaz", "whatsapp": "+92 300 555 0103", "city": "Harappa", "area": "Harappa Town" },
+    { "email": "servo-demo-customer-04@example.com", "name": "Usman Khalid", "whatsapp": "+92 300 555 0104", "city": "Sahiwal", "area": "Model Town" },
+    { "email": "servo-demo-customer-05@example.com", "name": "Zainab Rafiq", "whatsapp": "+92 300 555 0105", "city": "Faisalabad", "area": "D Ground" }
+  ]
+}

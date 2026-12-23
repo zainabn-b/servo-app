@@ -1,0 +1,1016 @@
+{
+  "format_version": 1,
+  "auth_requirements": {
+    "endpoint": "Supabase Auth Admin API",
+    "signup_role_metadata": "professional",
+    "email_confirmed_by_operator_script": true,
+    "demo_marker": "app_metadata.servo_demo_seed",
+    "marker_value": "servo-final-project-v1",
+    "email_pattern": "servo-demo-tech-01@example.com through servo-demo-tech-30@example.com",
+    "password_source": "SERVO_DEMO_PASSWORD environment variable; never stored in this file"
+  },
+  "technicians": [
+    {
+      "email": "servo-demo-tech-01@example.com",
+      "name": "Ayesha Malik",
+      "city": "Lahore",
+      "whatsapp": "+92 300 000 0101"
+    },
+    {
+      "email": "servo-demo-tech-02@example.com",
+      "name": "Bilal Ahmed",
+      "city": "Lahore",
+      "whatsapp": "+92 300 000 0102"
+    },
+    {
+      "email": "servo-demo-tech-03@example.com",
+      "name": "Hira Shah",
+      "city": "Lahore",
+      "whatsapp": "+92 300 000 0103"
+    },
+    {
+      "email": "servo-demo-tech-04@example.com",
+      "name": "Usman Tariq",
+      "city": "Lahore",
+      "whatsapp": "+92 300 000 0104"
+    },
+    {
+      "email": "servo-demo-tech-05@example.com",
+      "name": "Zainab Raza",
+      "city": "Lahore",
+      "whatsapp": "+92 300 000 0105"
+    },
+    {
+      "email": "servo-demo-tech-06@example.com",
+      "name": "Hamza Siddiqui",
+      "city": "Karachi",
+      "whatsapp": "+92 300 000 0106"
+    },
+    {
+      "email": "servo-demo-tech-07@example.com",
+      "name": "Sana Qureshi",
+      "city": "Karachi",
+      "whatsapp": "+92 300 000 0107"
+    },
+    {
+      "email": "servo-demo-tech-08@example.com",
+      "name": "Danish Khan",
+      "city": "Karachi",
+      "whatsapp": "+92 300 000 0108"
+    },
+    {
+      "email": "servo-demo-tech-09@example.com",
+      "name": "Maryam Ali",
+      "city": "Karachi",
+      "whatsapp": "+92 300 000 0109"
+    },
+    {
+      "email": "servo-demo-tech-10@example.com",
+      "name": "Fahad Iqbal",
+      "city": "Karachi",
+      "whatsapp": "+92 300 000 0110"
+    },
+    {
+      "email": "servo-demo-tech-11@example.com",
+      "name": "Omar Farooq",
+      "city": "Islamabad",
+      "whatsapp": "+92 300 000 0111"
+    },
+    {
+      "email": "servo-demo-tech-12@example.com",
+      "name": "Nida Hussain",
+      "city": "Islamabad",
+      "whatsapp": "+92 300 000 0112"
+    },
+    {
+      "email": "servo-demo-tech-13@example.com",
+      "name": "Saad Mahmood",
+      "city": "Islamabad",
+      "whatsapp": "+92 300 000 0113"
+    },
+    {
+      "email": "servo-demo-tech-14@example.com",
+      "name": "Areeba Khalid",
+      "city": "Islamabad",
+      "whatsapp": "+92 300 000 0114"
+    },
+    {
+      "email": "servo-demo-tech-15@example.com",
+      "name": "Taha Mir",
+      "city": "Islamabad",
+      "whatsapp": "+92 300 000 0115"
+    },
+    {
+      "email": "servo-demo-tech-16@example.com",
+      "name": "Rimsha Javed",
+      "city": "Rawalpindi",
+      "whatsapp": "+92 300 000 0116"
+    },
+    {
+      "email": "servo-demo-tech-17@example.com",
+      "name": "Abdullah Sheikh",
+      "city": "Rawalpindi",
+      "whatsapp": "+92 300 000 0117"
+    },
+    {
+      "email": "servo-demo-tech-18@example.com",
+      "name": "Iqra Nadeem",
+      "city": "Rawalpindi",
+      "whatsapp": "+92 300 000 0118"
+    },
+    {
+      "email": "servo-demo-tech-19@example.com",
+      "name": "Kashif Butt",
+      "city": "Rawalpindi",
+      "whatsapp": "+92 300 000 0119"
+    },
+    {
+      "email": "servo-demo-tech-20@example.com",
+      "name": "Mahnoor Aslam",
+      "city": "Rawalpindi",
+      "whatsapp": "+92 300 000 0120"
+    },
+    {
+      "email": "servo-demo-tech-21@example.com",
+      "name": "Imran Yousaf",
+      "city": "Faisalabad",
+      "whatsapp": "+92 300 000 0121"
+    },
+    {
+      "email": "servo-demo-tech-22@example.com",
+      "name": "Eman Saeed",
+      "city": "Faisalabad",
+      "whatsapp": "+92 300 000 0122"
+    },
+    {
+      "email": "servo-demo-tech-23@example.com",
+      "name": "Waqas Arif",
+      "city": "Faisalabad",
+      "whatsapp": "+92 300 000 0123"
+    },
+    {
+      "email": "servo-demo-tech-24@example.com",
+      "name": "Laiba Noor",
+      "city": "Faisalabad",
+      "whatsapp": "+92 300 000 0124"
+    },
+    {
+      "email": "servo-demo-tech-25@example.com",
+      "name": "Shahzaib Akhtar",
+      "city": "Faisalabad",
+      "whatsapp": "+92 300 000 0125"
+    },
+    {
+      "email": "servo-demo-tech-26@example.com",
+      "name": "Muneeb Ilyas",
+      "city": "Sahiwal",
+      "whatsapp": "+92 300 000 0126"
+    },
+    {
+      "email": "servo-demo-tech-27@example.com",
+      "name": "Fatima Nawaz",
+      "city": "Sahiwal",
+      "whatsapp": "+92 300 000 0127"
+    },
+    {
+      "email": "servo-demo-tech-28@example.com",
+      "name": "Rehan Asghar",
+      "city": "Sahiwal",
+      "whatsapp": "+92 300 000 0128"
+    },
+    {
+      "email": "servo-demo-tech-29@example.com",
+      "name": "Kiran Bashir",
+      "city": "Sahiwal",
+      "whatsapp": "+92 300 000 0129"
+    },
+    {
+      "email": "servo-demo-tech-30@example.com",
+      "name": "Arslan Cheema",
+      "city": "Sahiwal",
+      "whatsapp": "+92 300 000 0130"
+    }
+  ],
+  "categories": [
+    {
+      "category_name": "Cleaning",
+      "services": [
+        {
+          "service_name": "Complete Home Deep Clean",
+          "description": "Detailed room-by-room cleaning for apartments and family homes in Pakistan.",
+          "price_pkr": 4500,
+          "unit": "per home"
+        },
+        {
+          "service_name": "Kitchen Degreasing and Sanitizing",
+          "description": "Kitchen surfaces, cabinets and stovetop cleaned with suitable household products.",
+          "price_pkr": 1800,
+          "unit": "per kitchen"
+        },
+        {
+          "service_name": "Bathroom Scrub and Descale",
+          "description": "Tiles, fixtures and washroom surfaces scrubbed and rinsed.",
+          "price_pkr": 1400,
+          "unit": "per bathroom"
+        },
+        {
+          "service_name": "Move-in Cleaning Service",
+          "description": "Empty-home cleaning before a family moves into a new residence.",
+          "price_pkr": 5500,
+          "unit": "per home"
+        },
+        {
+          "service_name": "Sofa and Upholstery Refresh",
+          "description": "Fabric sofa vacuuming and spot treatment; material suitability checked first.",
+          "price_pkr": 2200,
+          "unit": "per set"
+        },
+        {
+          "service_name": "Weekly Housekeeping Visit",
+          "description": "Scheduled maintenance cleaning for a typical two-bedroom home.",
+          "price_pkr": 2500,
+          "unit": "per visit"
+        }
+      ]
+    },
+    {
+      "category_name": "Plumbing",
+      "services": [
+        {
+          "service_name": "Emergency Tap and Pipe Leak Repair",
+          "description": "Inspection and repair of common kitchen or bathroom tap and pipe leaks.",
+          "price_pkr": 1800,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Washroom Flush Tank Repair",
+          "description": "Diagnosis and repair of flush tank valves and water flow.",
+          "price_pkr": 1600,
+          "unit": "per unit"
+        },
+        {
+          "service_name": "Kitchen Sink Drain Clearing",
+          "description": "Clearing a slow or blocked domestic sink drain using suitable tools.",
+          "price_pkr": 2000,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Water Motor Connection Check",
+          "description": "Inspection of household water motor connections and visible pipe joints.",
+          "price_pkr": 2500,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "New Basin Mixer Installation",
+          "description": "Removal of an old mixer and fitting of a customer-supplied replacement.",
+          "price_pkr": 2200,
+          "unit": "per fixture"
+        },
+        {
+          "service_name": "Overhead Tank Float Valve Service",
+          "description": "Float valve adjustment or replacement for rooftop water tanks.",
+          "price_pkr": 1900,
+          "unit": "per tank"
+        }
+      ]
+    },
+    {
+      "category_name": "Electrical",
+      "services": [
+        {
+          "service_name": "Ceiling Fan Repair and Balancing",
+          "description": "Inspection of a noisy or slow ceiling fan, including basic balancing.",
+          "price_pkr": 1800,
+          "unit": "per fan"
+        },
+        {
+          "service_name": "LED Light and Switch Installation",
+          "description": "Installation of customer-supplied LED lighting and wall switches.",
+          "price_pkr": 1200,
+          "unit": "per point"
+        },
+        {
+          "service_name": "Circuit Breaker Fault Inspection",
+          "description": "Safe inspection of a tripping household breaker and connected circuit.",
+          "price_pkr": 2500,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Room Wiring Troubleshooting",
+          "description": "Diagnosis of a faulty room circuit and minor accessible wiring repairs.",
+          "price_pkr": 2200,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Exhaust Fan Installation",
+          "description": "Fitting and testing a customer-supplied bathroom or kitchen exhaust fan.",
+          "price_pkr": 2000,
+          "unit": "per fan"
+        },
+        {
+          "service_name": "UPS and Battery Wiring Check",
+          "description": "Inspection of household UPS wiring and visible battery connections.",
+          "price_pkr": 1800,
+          "unit": "per visit"
+        }
+      ]
+    },
+    {
+      "category_name": "Carpentry",
+      "services": [
+        {
+          "service_name": "Door Alignment and Lock Repair",
+          "description": "Adjustment of a sticking wooden door and basic lock fitting.",
+          "price_pkr": 1800,
+          "unit": "per door"
+        },
+        {
+          "service_name": "Custom Wall Shelf Installation",
+          "description": "Measurement and fitting of a customer-supplied shelf on a suitable wall.",
+          "price_pkr": 1500,
+          "unit": "per shelf"
+        },
+        {
+          "service_name": "Wardrobe Hinge and Handle Repair",
+          "description": "Repair or replacement of common wardrobe hinges and handles.",
+          "price_pkr": 1400,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Dining Chair Joint Repair",
+          "description": "Tightening and repair of loose wooden dining chair joints.",
+          "price_pkr": 1200,
+          "unit": "per chair"
+        },
+        {
+          "service_name": "Kitchen Cabinet Door Adjustment",
+          "description": "Alignment of cabinet doors and adjustment of hinges and catches.",
+          "price_pkr": 1600,
+          "unit": "per kitchen"
+        },
+        {
+          "service_name": "Custom Bedside Table Build",
+          "description": "Made-to-measure bedside table; material and finish agreed before work.",
+          "price_pkr": 8500,
+          "unit": "per unit"
+        }
+      ]
+    },
+    {
+      "category_name": "Painting",
+      "services": [
+        {
+          "service_name": "Two-Room Interior Repaint",
+          "description": "Surface preparation and repainting of two standard rooms with agreed finish.",
+          "price_pkr": 18000,
+          "unit": "per project"
+        },
+        {
+          "service_name": "Bedroom Wall Touch-up",
+          "description": "Patch preparation and matching paint touch-up for a bedroom wall.",
+          "price_pkr": 4500,
+          "unit": "per wall"
+        },
+        {
+          "service_name": "Exterior Gate Repainting",
+          "description": "Sanding and repainting of a standard metal house gate.",
+          "price_pkr": 6500,
+          "unit": "per gate"
+        },
+        {
+          "service_name": "Ceiling Whitewash Service",
+          "description": "Preparation and whitewash of a typical residential room ceiling.",
+          "price_pkr": 5500,
+          "unit": "per room"
+        },
+        {
+          "service_name": "Small Shopfront Repaint",
+          "description": "Preparation and repainting of a compact shopfront with selected colors.",
+          "price_pkr": 12000,
+          "unit": "per project"
+        },
+        {
+          "service_name": "Feature Wall Paint Finish",
+          "description": "Preparation and decorative paint finish for one interior feature wall.",
+          "price_pkr": 7500,
+          "unit": "per wall"
+        }
+      ]
+    },
+    {
+      "category_name": "House Cleaning",
+      "services": [
+        {
+          "service_name": "Two-Bedroom Apartment Clean",
+          "description": "Routine cleaning of bedrooms, lounge, kitchen and one bathroom.",
+          "price_pkr": 3000,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Deep Clean Before Eid",
+          "description": "Detailed household clean covering reachable surfaces and floors.",
+          "price_pkr": 5200,
+          "unit": "per home"
+        },
+        {
+          "service_name": "Kitchen Cabinet Interior Clean",
+          "description": "Customer empties cabinets before interior and front cleaning.",
+          "price_pkr": 2100,
+          "unit": "per kitchen"
+        },
+        {
+          "service_name": "Washroom Tile and Grout Clean",
+          "description": "Focused scrub of washroom tile, grout and common water marks.",
+          "price_pkr": 1700,
+          "unit": "per bathroom"
+        },
+        {
+          "service_name": "Post-Guests Home Refresh",
+          "description": "Quick reset of lounge, kitchen and guest washroom after a gathering.",
+          "price_pkr": 2400,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Monthly Maid Service Visit",
+          "description": "Scheduled monthly maintenance clean for a small household.",
+          "price_pkr": 2600,
+          "unit": "per visit"
+        }
+      ]
+    },
+    {
+      "category_name": "Carpet Cleaning",
+      "services": [
+        {
+          "service_name": "Living Room Carpet Wash",
+          "description": "On-site cleaning for a standard living room carpet, subject to fabric check.",
+          "price_pkr": 3200,
+          "unit": "per carpet"
+        },
+        {
+          "service_name": "Bedroom Carpet Deep Clean",
+          "description": "Deep vacuum and appropriate wash for one bedroom carpet.",
+          "price_pkr": 2500,
+          "unit": "per carpet"
+        },
+        {
+          "service_name": "Prayer Rug Wash and Dry",
+          "description": "Gentle cleaning of household prayer rugs with material-appropriate care.",
+          "price_pkr": 600,
+          "unit": "per rug"
+        },
+        {
+          "service_name": "Stair Runner Carpet Clean",
+          "description": "Cleaning of a standard residential stair runner and landing.",
+          "price_pkr": 3800,
+          "unit": "per staircase"
+        },
+        {
+          "service_name": "Office Carpet Spot Treatment",
+          "description": "Treatment of common spots on a small office carpet.",
+          "price_pkr": 4500,
+          "unit": "per room"
+        },
+        {
+          "service_name": "Carpet Odour Refresh",
+          "description": "Vacuuming and odour treatment for one household carpet.",
+          "price_pkr": 1800,
+          "unit": "per carpet"
+        }
+      ]
+    },
+    {
+      "category_name": "Window Cleaning",
+      "services": [
+        {
+          "service_name": "Apartment Window Inside Clean",
+          "description": "Interior glass cleaning for standard apartment windows.",
+          "price_pkr": 1600,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Balcony Glass and Track Clean",
+          "description": "Cleaning reachable balcony glass panels, frames and tracks.",
+          "price_pkr": 2200,
+          "unit": "per balcony"
+        },
+        {
+          "service_name": "Shopfront Glass Cleaning",
+          "description": "Streak-free cleaning of a small ground-floor shopfront.",
+          "price_pkr": 1800,
+          "unit": "per frontage"
+        },
+        {
+          "service_name": "Mosquito Net Wash",
+          "description": "Careful cleaning of removable household window mosquito nets.",
+          "price_pkr": 500,
+          "unit": "per net"
+        },
+        {
+          "service_name": "Solar Room Window Package",
+          "description": "Cleaning of reachable windows in a standard residential room.",
+          "price_pkr": 1200,
+          "unit": "per room"
+        },
+        {
+          "service_name": "Window Frame Dust Removal",
+          "description": "Dust and grime removal from reachable window frames and sills.",
+          "price_pkr": 900,
+          "unit": "per room"
+        }
+      ]
+    },
+    {
+      "category_name": "Leak Repair",
+      "services": [
+        {
+          "service_name": "Kitchen Under-Sink Leak Fix",
+          "description": "Repair of common trap, connector or tap leaks below a kitchen sink.",
+          "price_pkr": 1900,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Bathroom Shower Leak Inspection",
+          "description": "Inspection of shower fittings and repair of accessible fixture leaks.",
+          "price_pkr": 2100,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Concealed Leak Assessment",
+          "description": "Initial non-destructive assessment of suspected wall or floor leakage.",
+          "price_pkr": 3500,
+          "unit": "per assessment"
+        },
+        {
+          "service_name": "Water Line Joint Resealing",
+          "description": "Resealing of an accessible household water-line joint.",
+          "price_pkr": 1600,
+          "unit": "per joint"
+        },
+        {
+          "service_name": "Roof Pipe Drip Repair",
+          "description": "Repair of an accessible rooftop pipe drip after leak source inspection.",
+          "price_pkr": 2400,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Toilet Base Leak Check",
+          "description": "Inspection and basic resealing assessment around a toilet base.",
+          "price_pkr": 2000,
+          "unit": "per visit"
+        }
+      ]
+    },
+    {
+      "category_name": "Drain Cleaning",
+      "services": [
+        {
+          "service_name": "Kitchen Drain Block Removal",
+          "description": "Clearing a common kitchen sink blockage and checking water flow.",
+          "price_pkr": 1800,
+          "unit": "per drain"
+        },
+        {
+          "service_name": "Bathroom Floor Trap Cleaning",
+          "description": "Cleaning a slow bathroom floor trap using domestic plumbing tools.",
+          "price_pkr": 1500,
+          "unit": "per drain"
+        },
+        {
+          "service_name": "Outdoor Gully Drain Clearing",
+          "description": "Clearing leaves and common debris from an accessible outdoor gully.",
+          "price_pkr": 2200,
+          "unit": "per drain"
+        },
+        {
+          "service_name": "Wash Basin Waste Pipe Clean",
+          "description": "Cleaning a blocked basin waste pipe and testing drainage.",
+          "price_pkr": 1400,
+          "unit": "per basin"
+        },
+        {
+          "service_name": "Laundry Drain Line Service",
+          "description": "Inspection and clearing of a household washing machine drain line.",
+          "price_pkr": 1900,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Pre-Monsoon Drain Check",
+          "description": "Basic inspection and clearing of accessible household drains.",
+          "price_pkr": 2800,
+          "unit": "per home"
+        }
+      ]
+    },
+    {
+      "category_name": "Pipe Installation",
+      "services": [
+        {
+          "service_name": "New Kitchen Water Line",
+          "description": "Installation of an accessible kitchen water line; materials quoted separately.",
+          "price_pkr": 3200,
+          "unit": "per line"
+        },
+        {
+          "service_name": "Bathroom Shower Pipe Fitting",
+          "description": "Fitting a customer-selected shower pipe and checking connections.",
+          "price_pkr": 2400,
+          "unit": "per fixture"
+        },
+        {
+          "service_name": "Washing Machine Inlet Point",
+          "description": "Installation of an accessible washing machine water inlet point.",
+          "price_pkr": 2800,
+          "unit": "per point"
+        },
+        {
+          "service_name": "Garden Tap Pipe Extension",
+          "description": "Short outdoor pipe extension and tap fitting for a home garden.",
+          "price_pkr": 3500,
+          "unit": "per project"
+        },
+        {
+          "service_name": "Water Filter Connection Pipe",
+          "description": "Connection piping for a household water filter supplied by customer.",
+          "price_pkr": 1800,
+          "unit": "per unit"
+        },
+        {
+          "service_name": "PVC Waste Pipe Replacement",
+          "description": "Replacement of a short accessible domestic PVC waste pipe section.",
+          "price_pkr": 2600,
+          "unit": "per section"
+        }
+      ]
+    },
+    {
+      "category_name": "Wiring",
+      "services": [
+        {
+          "service_name": "Single Room Wiring Repair",
+          "description": "Troubleshooting and minor repair of accessible single-room wiring.",
+          "price_pkr": 2500,
+          "unit": "per room"
+        },
+        {
+          "service_name": "New Socket Point Wiring",
+          "description": "Installation wiring for one socket point after a safety check.",
+          "price_pkr": 2200,
+          "unit": "per point"
+        },
+        {
+          "service_name": "Kitchen Appliance Circuit Check",
+          "description": "Inspection of the visible circuit serving a kitchen appliance.",
+          "price_pkr": 2100,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Main Board Wire Tightening",
+          "description": "Inspection and safe tightening of accessible distribution board terminals.",
+          "price_pkr": 2800,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Outdoor Light Wiring Run",
+          "description": "Short protected wiring run for a customer-supplied outdoor light.",
+          "price_pkr": 3200,
+          "unit": "per run"
+        },
+        {
+          "service_name": "Earthing Continuity Test",
+          "description": "Basic earthing continuity check at accessible household points.",
+          "price_pkr": 2000,
+          "unit": "per visit"
+        }
+      ]
+    },
+    {
+      "category_name": "Light Installation",
+      "services": [
+        {
+          "service_name": "Pendant Light Installation",
+          "description": "Fitting and testing a customer-supplied pendant light.",
+          "price_pkr": 1800,
+          "unit": "per light"
+        },
+        {
+          "service_name": "LED Panel Ceiling Fit",
+          "description": "Installation of a customer-supplied LED ceiling panel.",
+          "price_pkr": 1500,
+          "unit": "per panel"
+        },
+        {
+          "service_name": "Outdoor Security Light Fit",
+          "description": "Mounting and connection of a customer-supplied security light.",
+          "price_pkr": 2200,
+          "unit": "per light"
+        },
+        {
+          "service_name": "Kitchen Under-Cabinet Lights",
+          "description": "Installation of low-voltage under-cabinet lights supplied by customer.",
+          "price_pkr": 2500,
+          "unit": "per run"
+        },
+        {
+          "service_name": "Chandelier Assembly and Fit",
+          "description": "Assembly and fitting of a household chandelier after weight check.",
+          "price_pkr": 4500,
+          "unit": "per fixture"
+        },
+        {
+          "service_name": "Staircase Sensor Light Setup",
+          "description": "Installation of a customer-supplied sensor light at an accessible point.",
+          "price_pkr": 2300,
+          "unit": "per point"
+        }
+      ]
+    },
+    {
+      "category_name": "Fan Repair",
+      "services": [
+        {
+          "service_name": "Ceiling Fan Capacitor Replacement",
+          "description": "Diagnosis and replacement of a common ceiling fan capacitor.",
+          "price_pkr": 1500,
+          "unit": "per fan"
+        },
+        {
+          "service_name": "Fan Bearing Noise Service",
+          "description": "Inspection and servicing of a noisy household ceiling fan.",
+          "price_pkr": 1900,
+          "unit": "per fan"
+        },
+        {
+          "service_name": "Pedestal Fan Motor Check",
+          "description": "Basic diagnosis and repair estimate for a pedestal fan motor.",
+          "price_pkr": 1600,
+          "unit": "per fan"
+        },
+        {
+          "service_name": "Exhaust Fan Cleaning and Repair",
+          "description": "Cleaning and basic repair of an accessible exhaust fan.",
+          "price_pkr": 1800,
+          "unit": "per fan"
+        },
+        {
+          "service_name": "Ceiling Fan Regulator Replacement",
+          "description": "Replacement and test of a customer-selected fan regulator.",
+          "price_pkr": 1200,
+          "unit": "per regulator"
+        },
+        {
+          "service_name": "Fan Installation and Testing",
+          "description": "Installation of a customer-supplied ceiling fan at an existing point.",
+          "price_pkr": 2000,
+          "unit": "per fan"
+        }
+      ]
+    },
+    {
+      "category_name": "Furniture Making",
+      "services": [
+        {
+          "service_name": "Custom Sheesham Side Table",
+          "description": "Made-to-order side table with agreed dimensions and wood finish.",
+          "price_pkr": 12500,
+          "unit": "per unit"
+        },
+        {
+          "service_name": "Simple Study Desk Build",
+          "description": "Custom study desk for a home, with finish agreed before work.",
+          "price_pkr": 18500,
+          "unit": "per unit"
+        },
+        {
+          "service_name": "Compact Shoe Rack Fabrication",
+          "description": "Made-to-measure entry shoe rack for a typical Pakistani home.",
+          "price_pkr": 9500,
+          "unit": "per unit"
+        },
+        {
+          "service_name": "Wooden Bookshelf Build",
+          "description": "Custom bookshelf made to fit a customer's wall and storage needs.",
+          "price_pkr": 16000,
+          "unit": "per unit"
+        },
+        {
+          "service_name": "TV Console Cabinet Making",
+          "description": "Low TV console with agreed shelves, size and surface finish.",
+          "price_pkr": 22000,
+          "unit": "per unit"
+        },
+        {
+          "service_name": "Single-Bed Storage Box Build",
+          "description": "Made-to-measure under-bed storage box with simple finish.",
+          "price_pkr": 11000,
+          "unit": "per unit"
+        }
+      ]
+    },
+    {
+      "category_name": "Door Repair",
+      "services": [
+        {
+          "service_name": "Main Door Lock Alignment",
+          "description": "Adjustment of a misaligned lock and strike plate on a house door.",
+          "price_pkr": 1800,
+          "unit": "per door"
+        },
+        {
+          "service_name": "Bedroom Door Hinge Replacement",
+          "description": "Replacement of worn hinges and door alignment check.",
+          "price_pkr": 1500,
+          "unit": "per door"
+        },
+        {
+          "service_name": "Door Handle and Latch Repair",
+          "description": "Repair or fitting of a standard interior door handle and latch.",
+          "price_pkr": 1200,
+          "unit": "per door"
+        },
+        {
+          "service_name": "Wooden Door Edge Repair",
+          "description": "Minor repair to a swollen or chipped wooden door edge.",
+          "price_pkr": 2200,
+          "unit": "per door"
+        },
+        {
+          "service_name": "Sliding Door Roller Service",
+          "description": "Adjustment or replacement of common sliding-door rollers.",
+          "price_pkr": 2400,
+          "unit": "per door"
+        },
+        {
+          "service_name": "Door Closer Installation",
+          "description": "Installation of a customer-supplied closer on a suitable door.",
+          "price_pkr": 2800,
+          "unit": "per unit"
+        }
+      ]
+    },
+    {
+      "category_name": "Custom Shelves",
+      "services": [
+        {
+          "service_name": "Floating Lounge Shelf",
+          "description": "Measurement and installation of one floating lounge shelf.",
+          "price_pkr": 2200,
+          "unit": "per shelf"
+        },
+        {
+          "service_name": "Kitchen Spice Shelf Set",
+          "description": "Compact wall-mounted spice shelves for a home kitchen.",
+          "price_pkr": 3500,
+          "unit": "per set"
+        },
+        {
+          "service_name": "Bathroom Corner Shelf Fit",
+          "description": "Installation of a customer-supplied bathroom corner shelf.",
+          "price_pkr": 1400,
+          "unit": "per shelf"
+        },
+        {
+          "service_name": "Study Room Book Shelves",
+          "description": "Custom wall shelving for books and study materials.",
+          "price_pkr": 7800,
+          "unit": "per project"
+        },
+        {
+          "service_name": "Laundry Utility Shelf",
+          "description": "Moisture-suitable utility shelf for a laundry area.",
+          "price_pkr": 3200,
+          "unit": "per shelf"
+        },
+        {
+          "service_name": "Shop Display Wall Shelves",
+          "description": "Basic wall display shelving for a small local shop.",
+          "price_pkr": 9500,
+          "unit": "per project"
+        }
+      ]
+    },
+    {
+      "category_name": "Interior Painting",
+      "services": [
+        {
+          "service_name": "Single Bedroom Repaint",
+          "description": "Preparation and repainting of one standard bedroom.",
+          "price_pkr": 9500,
+          "unit": "per room"
+        },
+        {
+          "service_name": "Lounge Accent Wall Finish",
+          "description": "Preparation and repainting of one lounge accent wall.",
+          "price_pkr": 6500,
+          "unit": "per wall"
+        },
+        {
+          "service_name": "Kitchen Washable Paint Coat",
+          "description": "Washable finish repaint for a standard residential kitchen.",
+          "price_pkr": 8500,
+          "unit": "per kitchen"
+        },
+        {
+          "service_name": "Stairwell Interior Repaint",
+          "description": "Repainting of an accessible residential stairwell and landing.",
+          "price_pkr": 14500,
+          "unit": "per project"
+        },
+        {
+          "service_name": "Small Office Interior Refresh",
+          "description": "Repainting of a compact office room with agreed colors.",
+          "price_pkr": 12000,
+          "unit": "per room"
+        },
+        {
+          "service_name": "Rental Unit Touch-up Package",
+          "description": "Touch-up painting for a small rental unit before handover.",
+          "price_pkr": 7500,
+          "unit": "per visit"
+        }
+      ]
+    },
+    {
+      "category_name": "Exterior Painting",
+      "services": [
+        {
+          "service_name": "Front Boundary Wall Repaint",
+          "description": "Preparation and repainting of a standard front boundary wall.",
+          "price_pkr": 13500,
+          "unit": "per project"
+        },
+        {
+          "service_name": "Balcony Exterior Wall Coat",
+          "description": "Weather-suitable repaint of a small residential balcony wall.",
+          "price_pkr": 7000,
+          "unit": "per wall"
+        },
+        {
+          "service_name": "Metal Gate Primer and Paint",
+          "description": "Surface preparation, primer and paint for a standard metal gate.",
+          "price_pkr": 7800,
+          "unit": "per gate"
+        },
+        {
+          "service_name": "Shop Shutter Repaint",
+          "description": "Preparation and repainting of a small shop shutter.",
+          "price_pkr": 10500,
+          "unit": "per shutter"
+        },
+        {
+          "service_name": "Exterior Window Frame Paint",
+          "description": "Repainting of reachable exterior window frames.",
+          "price_pkr": 2500,
+          "unit": "per window"
+        },
+        {
+          "service_name": "Veranda Wall Weather Coat",
+          "description": "Weather-resistant paint application on a typical veranda wall.",
+          "price_pkr": 8500,
+          "unit": "per project"
+        }
+      ]
+    },
+    {
+      "category_name": "Wallpaper Installation",
+      "services": [
+        {
+          "service_name": "Bedroom Feature Wallpaper Fit",
+          "description": "Installation of customer-supplied wallpaper on one feature wall.",
+          "price_pkr": 5500,
+          "unit": "per wall"
+        },
+        {
+          "service_name": "Lounge Wallpaper Panel Setup",
+          "description": "Wallpaper fitting for a measured lounge wall section.",
+          "price_pkr": 6800,
+          "unit": "per wall"
+        },
+        {
+          "service_name": "Kids Room Wallpaper Installation",
+          "description": "Careful fitting of customer-supplied wallpaper in a child's room.",
+          "price_pkr": 6200,
+          "unit": "per room"
+        },
+        {
+          "service_name": "Wallpaper Seam Repair",
+          "description": "Repair and re-adhesion of loose wallpaper seams in one room.",
+          "price_pkr": 1800,
+          "unit": "per visit"
+        },
+        {
+          "service_name": "Small Office Wallpaper Fit",
+          "description": "Installation of customer-supplied wallpaper in a compact office.",
+          "price_pkr": 7500,
+          "unit": "per room"
+        },
+        {
+          "service_name": "Old Wallpaper Removal",
+          "description": "Careful removal of wallpaper from one standard room wall.",
+          "price_pkr": 3200,
+          "unit": "per wall"
+        }
+      ]
+    }
+  ]
+}
