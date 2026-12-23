@@ -1,5 +1,5 @@
 buildscript {
-    val kotlin_version by extra("2.4.0") // ✅ Add this line
+    val kotlin_version by extra("2.4.10") // ✅ Add this line
 
     repositories {
         google()
